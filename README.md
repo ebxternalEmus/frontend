@@ -1,1 +1,1 @@
-### IE Edgeには対応してません
+# MCBEUnconnectedPing
