@@ -1,1 +1,1 @@
-# palmkong
+# fancontrol
